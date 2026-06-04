@@ -1,0 +1,255 @@
+{
+  "common": {
+    "brand": "TechAcademy",
+    "tagline": "Electronics & Engineering Academy",
+    "loading": "Loading...",
+    "search": "Search",
+    "viewAll": "View all",
+    "readMore": "Read more",
+    "back": "Back",
+    "cancel": "Cancel",
+    "save": "Save",
+    "send": "Send",
+    "close": "Close",
+    "next": "Next",
+    "previous": "Previous",
+    "page": "Page",
+    "of": "of",
+    "results": "results",
+    "noResults": "No results",
+    "clearFilters": "Clear filters",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Sign in",
+    "logout": "Sign out",
+    "dashboard": "Dashboard",
+    "openMenu": "Open menu",
+    "commandPalette": "Search (Ctrl+K)"
+  },
+  "home": {
+    "hero": {
+      "badge": "#1 Electronics platform",
+      "title": "Training the electronics professionals of the future",
+      "subtitle": "Online courses in electronics, robotics, telecommunications and engineering taught by industry experts.",
+      "ctaPrimary": "Explore courses",
+      "ctaSecondary": "Learn more"
+    },
+    "stats": {
+      "title": "We grow with you",
+      "courses": "Available courses",
+      "students": "Active students",
+      "teachers": "Expert teachers",
+      "certifications": "Certificates issued"
+    },
+    "latest": {
+      "badge": "Just added",
+      "title": "Latest courses",
+      "subtitle": "The most recent additions to our catalog.",
+      "viewAll": "View all courses"
+    },
+    "categories": {
+      "badge": "Study areas",
+      "title": "Featured categories",
+      "subtitle": "Specializations designed for today's industry."
+    },
+    "benefits": {
+      "badge": "Why choose us",
+      "title": "Learn without limits",
+      "subtitle": "Everything you need to master electronics.",
+      "online": { "title": "100% online classes", "desc": "Learn at your own pace from anywhere." },
+      "certificate": { "title": "Official certificates", "desc": "Industry-backed upon completing each course." },
+      "material": { "title": "Downloadable material", "desc": "Schematics, datasheets and source code included." },
+      "teachers": { "title": "Expert teachers", "desc": "Active professionals from the tech industry." },
+      "community": { "title": "Active community", "desc": "Forums, collaborative projects and networking." }
+    },
+    "cta": {
+      "title": "Ready to boost your career?",
+      "subtitle": "Join thousands of students already building the future.",
+      "button": "Create free account"
+    },
+    "testimonials": {
+      "badge": "Testimonials",
+      "title": "What our students say"
+    },
+    "faq": {
+      "badge": "FAQ",
+      "title": "Got questions?",
+      "items": [
+        { "q": "Do courses include a certificate?", "a": "Yes, you get a verifiable digital certificate upon completing each course." },
+        { "q": "Do I need prior knowledge?", "a": "We have courses for every level, from beginner to advanced." },
+        { "q": "Do I get lifetime access?", "a": "Yes, once enrolled the content stays available with no expiration." },
+        { "q": "Is there teacher support?", "a": "Yes, you get Q&A forums and direct feedback from instructors." }
+      ]
+    },
+    "newsletter": {
+      "title": "Subscribe to our newsletter",
+      "subtitle": "Get news, new courses and exclusive discounts.",
+      "placeholder": "you@email.com",
+      "button": "Subscribe",
+      "success": "Thanks for subscribing!"
+    }
+  },
+  "courses": {
+    "title": "Course catalog",
+    "subtitle": "Explore our full offering of electronics and engineering training.",
+    "searchPlaceholder": "Search by name, teacher or category...",
+    "filters": "Filters",
+    "category": "Category",
+    "teacher": "Teacher",
+    "level": "Level",
+    "duration": "Duration",
+    "date": "Date",
+    "allCategories": "All categories",
+    "allTeachers": "All teachers",
+    "allLevels": "All levels",
+    "sortBy": "Sort by",
+    "sortNewest": "Newest",
+    "sortOldest": "Oldest",
+    "sortName": "Name (A-Z)",
+    "sortDuration": "Duration",
+    "gridView": "Grid view",
+    "listView": "List view",
+    "showing": "Showing",
+    "course": "course",
+    "courses_plural": "courses",
+    "empty": "We couldn't find courses matching those criteria.",
+    "by": "By",
+    "viewCourse": "View course",
+    "favorite": "Favorite",
+    "addFavorite": "Add to favorites",
+    "removeFavorite": "Remove from favorites"
+  },
+  "courseDetail": {
+    "overview": "Overview",
+    "objectives": "Learning objectives",
+    "syllabus": "Syllabus",
+    "instructor": "Instructor",
+    "related": "Related courses",
+    "enroll": "Enroll now",
+    "duration": "Duration",
+    "level": "Level",
+    "category": "Category",
+    "published": "Published",
+    "lessons": "lessons",
+    "module": "Module"
+  },
+  "levels": {
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced"
+  },
+  "categories": {
+    "analog": "Analog Circuits",
+    "digital": "Digital Circuits",
+    "communications": "Communications",
+    "robotics": "Robotics",
+    "embedded": "Embedded Systems",
+    "automation": "Industrial Automation",
+    "basics": "Basic Electronics",
+    "industrial": "Industrial Electronics",
+    "telecom": "Telecommunications",
+    "plc": "PLC",
+    "arduino": "Arduino",
+    "fpga": "FPGA",
+    "microcontrollers": "Microcontrollers",
+    "iot": "IoT"
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Enter your credentials to access the dashboard.",
+    "username": "Username",
+    "password": "Password",
+    "usernamePlaceholder": "admin",
+    "passwordPlaceholder": "••••",
+    "submit": "Sign in",
+    "demoHint": "Demo: username admin / password 1234",
+    "errorInvalid": "Invalid username or password.",
+    "success": "Signed in!"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "nav": { "home": "Home", "courses": "Courses", "profile": "Profile", "settings": "Settings" },
+    "totalCourses": "Total courses",
+    "inProgress": "In progress",
+    "completed": "Completed",
+    "certificates": "Certificates",
+    "recentCourses": "Recent courses",
+    "recentActivity": "Recent activity",
+    "viewHistory": "Viewing history",
+    "favorites": "My favorites",
+    "noFavorites": "You haven't added any favorites yet.",
+    "noHistory": "You haven't visited any course yet.",
+    "profile": { "title": "My profile", "name": "Name", "email": "Email", "role": "Role" },
+    "settings": { "title": "Settings", "appearance": "Appearance", "language": "Language" }
+  },
+  "about": {
+    "title": "About us",
+    "subtitle": "Training tech talent for over a decade.",
+    "history": "Our history",
+    "historyText": "TechAcademy was born with the mission to democratize access to high-level technical training in electronics and engineering.",
+    "mission": "Mission",
+    "missionText": "Provide accessible, practical, high-quality tech education to train the professionals the future needs.",
+    "vision": "Vision",
+    "visionText": "To be the reference platform for electronics and engineering training in the Spanish-speaking world.",
+    "values": "Values",
+    "valuesList": ["Academic excellence", "Constant innovation", "Community and collaboration", "Commitment to students"],
+    "team": "Teaching team",
+    "timeline": "Our journey",
+    "milestones": [
+      { "year": "2014", "title": "Founded", "desc": "TechAcademy is born with its first in-person courses." },
+      { "year": "2017", "title": "Online platform", "desc": "We launched our first digital courses platform." },
+      { "year": "2020", "title": "Regional expansion", "desc": "We reached students across Latin America." },
+      { "year": "2024", "title": "+50,000 students", "desc": "We surpassed 50,000 trained students." }
+    ]
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "Got questions? We're here to help.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "namePlaceholder": "Your full name",
+    "emailPlaceholder": "you@email.com",
+    "subjectPlaceholder": "What would you like to ask about?",
+    "messagePlaceholder": "Write your message here...",
+    "submit": "Send message",
+    "success": "Message sent! We'll get back to you soon.",
+    "info": { "title": "Contact information", "email": "Email", "phone": "Phone", "address": "Address" }
+  },
+  "footer": {
+    "about": "Leading platform for electronics, robotics and engineering training. We train the professionals of the future.",
+    "quickLinks": "Quick links",
+    "contact": "Contact",
+    "follow": "Follow us",
+    "newsletter": "Newsletter",
+    "newsletterText": "Subscribe and never miss an update.",
+    "rights": "All rights reserved."
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundText": "The page you're looking for doesn't exist or was moved.",
+    "goHome": "Go home",
+    "genericTitle": "Something went wrong",
+    "genericText": "An unexpected error occurred. Please try again.",
+    "retry": "Retry"
+  },
+  "command": {
+    "placeholder": "Type a command or search...",
+    "empty": "No results found.",
+    "pages": "Pages",
+    "courses": "Courses",
+    "actions": "Actions",
+    "toggleTheme": "Toggle theme"
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "common": {
+    "brand": "TechAcademy",
+    "tagline": "Academia de Electrónica e Ingeniería",
+    "loading": "Cargando...",
+    "search": "Buscar",
+    "viewAll": "Ver todo",
+    "readMore": "Leer más",
+    "back": "Volver",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "send": "Enviar",
+    "close": "Cerrar",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "page": "Página",
+    "of": "de",
+    "results": "resultados",
+    "noResults": "Sin resultados",
+    "clearFilters": "Limpiar filtros",
+    "language": "Idioma",
+    "theme": "Tema",
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  },
+  "nav": {
+    "home": "Inicio",
+    "courses": "Cursos",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "login": "Ingresar",
+    "logout": "Salir",
+    "dashboard": "Panel",
+    "openMenu": "Abrir menú",
+    "commandPalette": "Buscar (Ctrl+K)"
+  },
+  "home": {
+    "hero": {
+      "badge": "Plataforma #1 de electrónica",
+      "title": "Formando los profesionales de la electrónica del futuro",
+      "subtitle": "Cursos online de electrónica, robótica, telecomunicaciones e ingeniería dictados por expertos de la industria.",
+      "ctaPrimary": "Explorar cursos",
+      "ctaSecondary": "Conocer más"
+    },
+    "stats": {
+      "title": "Crecemos junto a vos",
+      "courses": "Cursos disponibles",
+      "students": "Estudiantes activos",
+      "teachers": "Profesores expertos",
+      "certifications": "Certificaciones emitidas"
+    },
+    "latest": {
+      "badge": "Recién agregados",
+      "title": "Últimos cursos",
+      "subtitle": "Las incorporaciones más recientes a nuestro catálogo.",
+      "viewAll": "Ver todos los cursos"
+    },
+    "categories": {
+      "badge": "Áreas de estudio",
+      "title": "Categorías destacadas",
+      "subtitle": "Especializaciones diseñadas para la industria actual."
+    },
+    "benefits": {
+      "badge": "Por qué elegirnos",
+      "title": "Aprendé sin límites",
+      "subtitle": "Todo lo que necesitás para dominar la electrónica.",
+      "online": { "title": "Clases 100% online", "desc": "Aprendé a tu ritmo desde cualquier lugar." },
+      "certificate": { "title": "Certificados oficiales", "desc": "Avalados por la industria al completar cada curso." },
+      "material": { "title": "Material descargable", "desc": "Esquemáticos, datasheets y código fuente incluidos." },
+      "teachers": { "title": "Profesores expertos", "desc": "Profesionales activos en la industria tecnológica." },
+      "community": { "title": "Comunidad activa", "desc": "Foros, proyectos colaborativos y networking." }
+    },
+    "cta": {
+      "title": "¿Listo para impulsar tu carrera?",
+      "subtitle": "Unite a miles de estudiantes que ya están construyendo el futuro.",
+      "button": "Crear cuenta gratis"
+    },
+    "testimonials": {
+      "badge": "Testimonios",
+      "title": "Lo que dicen nuestros estudiantes"
+    },
+    "faq": {
+      "badge": "Preguntas frecuentes",
+      "title": "¿Tenés dudas?",
+      "items": [
+        { "q": "¿Los cursos tienen certificado?", "a": "Sí, al completar cada curso obtenés un certificado digital verificable." },
+        { "q": "¿Necesito conocimientos previos?", "a": "Tenemos cursos para todos los niveles, desde inicial hasta avanzado." },
+        { "q": "¿Puedo acceder de por vida?", "a": "Sí, una vez inscripto el contenido queda disponible sin vencimiento." },
+        { "q": "¿Hay soporte de los profesores?", "a": "Sí, contás con foros de consulta y feedback directo de los docentes." }
+      ]
+    },
+    "newsletter": {
+      "title": "Suscribite al newsletter",
+      "subtitle": "Recibí novedades, nuevos cursos y descuentos exclusivos.",
+      "placeholder": "tu@email.com",
+      "button": "Suscribirme",
+      "success": "¡Gracias por suscribirte!"
+    }
+  },
+  "courses": {
+    "title": "Catálogo de cursos",
+    "subtitle": "Explorá nuestra oferta completa de formación en electrónica e ingeniería.",
+    "searchPlaceholder": "Buscar por nombre, profesor o categoría...",
+    "filters": "Filtros",
+    "category": "Categoría",
+    "teacher": "Profesor",
+    "level": "Nivel",
+    "duration": "Duración",
+    "date": "Fecha",
+    "allCategories": "Todas las categorías",
+    "allTeachers": "Todos los profesores",
+    "allLevels": "Todos los niveles",
+    "sortBy": "Ordenar por",
+    "sortNewest": "Más reciente",
+    "sortOldest": "Más antiguo",
+    "sortName": "Nombre (A-Z)",
+    "sortDuration": "Duración",
+    "gridView": "Vista en cuadrícula",
+    "listView": "Vista en lista",
+    "showing": "Mostrando",
+    "course": "curso",
+    "courses_plural": "cursos",
+    "empty": "No encontramos cursos con esos criterios.",
+    "by": "Por",
+    "viewCourse": "Ver curso",
+    "favorite": "Favorito",
+    "addFavorite": "Agregar a favoritos",
+    "removeFavorite": "Quitar de favoritos"
+  },
+  "courseDetail": {
+    "overview": "Descripción",
+    "objectives": "Objetivos de aprendizaje",
+    "syllabus": "Temario",
+    "instructor": "Instructor",
+    "related": "Cursos relacionados",
+    "enroll": "Inscribirme ahora",
+    "duration": "Duración",
+    "level": "Nivel",
+    "category": "Categoría",
+    "published": "Publicado",
+    "lessons": "lecciones",
+    "module": "Módulo"
+  },
+  "levels": {
+    "beginner": "Inicial",
+    "intermediate": "Intermedio",
+    "advanced": "Avanzado"
+  },
+  "categories": {
+    "analog": "Circuitos Analógicos",
+    "digital": "Circuitos Digitales",
+    "communications": "Comunicaciones",
+    "robotics": "Robótica",
+    "embedded": "Sistemas Embebidos",
+    "automation": "Automatización Industrial",
+    "basics": "Electrónica Básica",
+    "industrial": "Electrónica Industrial",
+    "telecom": "Telecomunicaciones",
+    "plc": "PLC",
+    "arduino": "Arduino",
+    "fpga": "FPGA",
+    "microcontrollers": "Microcontroladores",
+    "iot": "IoT"
+  },
+  "auth": {
+    "loginTitle": "Bienvenido de nuevo",
+    "loginSubtitle": "Ingresá tus credenciales para acceder al panel.",
+    "username": "Usuario",
+    "password": "Contraseña",
+    "usernamePlaceholder": "admin",
+    "passwordPlaceholder": "••••",
+    "submit": "Ingresar",
+    "demoHint": "Demo: usuario admin / contraseña 1234",
+    "errorInvalid": "Usuario o contraseña incorrectos.",
+    "success": "¡Sesión iniciada!"
+  },
+  "dashboard": {
+    "title": "Panel de control",
+    "welcome": "Hola de nuevo",
+    "nav": { "home": "Inicio", "courses": "Cursos", "profile": "Perfil", "settings": "Configuración" },
+    "totalCourses": "Total de cursos",
+    "inProgress": "En progreso",
+    "completed": "Completados",
+    "certificates": "Certificados",
+    "recentCourses": "Cursos recientes",
+    "recentActivity": "Actividad reciente",
+    "viewHistory": "Historial de visualización",
+    "favorites": "Mis favoritos",
+    "noFavorites": "Aún no agregaste favoritos.",
+    "noHistory": "Todavía no visitaste ningún curso.",
+    "profile": { "title": "Mi perfil", "name": "Nombre", "email": "Correo", "role": "Rol" },
+    "settings": { "title": "Configuración", "appearance": "Apariencia", "language": "Idioma" }
+  },
+  "about": {
+    "title": "Sobre nosotros",
+    "subtitle": "Formando talento tecnológico desde hace más de una década.",
+    "history": "Nuestra historia",
+    "historyText": "TechAcademy nació con la misión de democratizar el acceso a la formación técnica de alto nivel en electrónica e ingeniería.",
+    "mission": "Misión",
+    "missionText": "Brindar educación tecnológica accesible, práctica y de calidad para formar a los profesionales que el futuro necesita.",
+    "vision": "Visión",
+    "visionText": "Ser la plataforma de referencia en formación de electrónica e ingeniería de habla hispana.",
+    "values": "Valores",
+    "valuesList": ["Excelencia académica", "Innovación constante", "Comunidad y colaboración", "Compromiso con el estudiante"],
+    "team": "Equipo docente",
+    "timeline": "Nuestro camino",
+    "milestones": [
+      { "year": "2014", "title": "Fundación", "desc": "Nace TechAcademy con los primeros cursos presenciales." },
+      { "year": "2017", "title": "Plataforma online", "desc": "Lanzamos nuestra primera plataforma de cursos digitales." },
+      { "year": "2020", "title": "Expansión regional", "desc": "Llegamos a estudiantes de toda Latinoamérica." },
+      { "year": "2024", "title": "+50.000 estudiantes", "desc": "Superamos los 50.000 alumnos formados." }
+    ]
+  },
+  "contact": {
+    "title": "Contactanos",
+    "subtitle": "¿Tenés preguntas? Estamos para ayudarte.",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "namePlaceholder": "Tu nombre completo",
+    "emailPlaceholder": "tu@email.com",
+    "subjectPlaceholder": "¿Sobre qué querés consultar?",
+    "messagePlaceholder": "Escribí tu mensaje aquí...",
+    "submit": "Enviar mensaje",
+    "success": "¡Mensaje enviado! Te responderemos pronto.",
+    "info": { "title": "Información de contacto", "email": "Correo", "phone": "Teléfono", "address": "Dirección" }
+  },
+  "footer": {
+    "about": "Plataforma líder en formación de electrónica, robótica e ingeniería. Formamos a los profesionales del futuro.",
+    "quickLinks": "Enlaces rápidos",
+    "contact": "Contacto",
+    "follow": "Seguinos",
+    "newsletter": "Newsletter",
+    "newsletterText": "Suscribite y no te pierdas ninguna novedad.",
+    "rights": "Todos los derechos reservados."
+  },
+  "errors": {
+    "notFoundTitle": "Página no encontrada",
+    "notFoundText": "La página que buscás no existe o fue movida.",
+    "goHome": "Ir al inicio",
+    "genericTitle": "Algo salió mal",
+    "genericText": "Ocurrió un error inesperado. Intentá de nuevo.",
+    "retry": "Reintentar"
+  },
+  "command": {
+    "placeholder": "Escribí un comando o buscá...",
+    "empty": "No se encontraron resultados.",
+    "pages": "Páginas",
+    "courses": "Cursos",
+    "actions": "Acciones",
+    "toggleTheme": "Cambiar tema"
+  }
+}
