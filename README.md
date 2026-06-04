@@ -4,7 +4,7 @@ Plataforma web moderna de cursos online (electrónica, robótica, telecomunicaci
 
 ## Stack
 
-- **Next.js 15.5** (App Router) — *ver nota sobre Next 16 abajo*
+- **Next.js 15.5** (App Router)
 - **TypeScript** (strict)
 - **Tailwind CSS v4** + tokens OKLCH (light/dark)
 - **Shadcn/UI** (componentes en `src/components/ui`)
