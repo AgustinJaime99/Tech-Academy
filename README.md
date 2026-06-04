@@ -34,6 +34,9 @@ La sesión se guarda en `localStorage` (+ cookie espejo para que el middleware p
 
 ## Arquitectura
 
+<img width="8035" height="4690" alt="Next js 15 Auth and Data-2026-06-04-194937" src="https://github.com/user-attachments/assets/c5b59a4e-33e0-4b5a-95f5-be91019f425b" />
+
+
 ```
 src/
   app/                # App Router
