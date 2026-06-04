@@ -76,16 +76,6 @@ src/
 - i18n ES/EN con selector, dark mode persistente, command palette (Ctrl/Cmd+K), scroll progress, scroll-to-top, skeletons, empty/error states, breadcrumbs, toasts.
 - SEO: Metadata API, Open Graph, sitemap, robots, JSON-LD.
 
-## Nota sobre Next.js 16
-
-El pedido especificaba Next 16. Al momento de generar el proyecto Next 16 no estaba como release estable para garantizar un build reproducible, así que se usó **Next 15.5** (mismo App Router y paradigma async params/`generateStaticParams`). Migrar es directo:
-
-```bash
-pnpm add next@latest eslint-config-next@latest
-```
-
-No se usó ninguna API removida en 16; el código ya emplea `params: Promise<…>` (async) y `setRequestLocale`.
-
 ## Imágenes
 
 Se usan hosts remotos de demo (`picsum.photos`, `i.pravatar.cc`) ya configurados en `next.config.ts` → `images.remotePatterns`.
